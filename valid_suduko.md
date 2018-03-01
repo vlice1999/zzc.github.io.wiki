@@ -11,7 +11,8 @@ A valid Sudoku board (partially filled) is not necessarily solvable. Only the fi
 # 解题思路
 分别检查每行每列每个九宫格的数字是否重复。
 # Python代码(251ms)
-`````class Solution(object):
+`````
+class Solution(object):
     def isValidSudoku(self, board):
         """
         :type board: List[List[str]]
