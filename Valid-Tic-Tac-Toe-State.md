@@ -10,7 +10,7 @@ The game also ends if all squares are non-empty.
 No more moves can be played if the game is over.
 通俗讲的“圈叉游戏”，其中“X”现行，判断给出的3*3列表是否合理。
 ## 题目分析
-①“X”的数目不会少于“O”②当“X”赢得时候比“O”数目多一③“O”赢得时候和“X”的数目相等④“X”“O”不可能都赢
+①“X”的数目不会少于“O”②当“X”赢得时候比“O”数目多一③“O”赢得时候和“X”的数目相等④只允许出现“三点成线”出现一次
 ## 解题思路
 ①判断“X”“O”的总数是否合理②判断“X”“O”赢得时候的数目是否合理
 ## Python代码(37ms)
