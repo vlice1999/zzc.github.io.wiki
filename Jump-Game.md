@@ -11,7 +11,7 @@ A = [3,2,1,0,4], return false.
 ## 题目分析
 判断走的最大长度是否大于数组长度，如果大于等于的话正确，否则错误
 ## 解题思路
-一开始直接用了递归，结果报错“RuntimeError: maximum recursion depth exceeded”，超出了Python的最大递归限度(999次)。在网上查找以后，发现了一种神奇的算法————贪心算法。通过不断找局部最优的方式找到全局最优解，不断缩小问题的规模。
+一开始直接用了递归，结果报错“RuntimeError: maximum recursion depth exceeded”，超出了Python的最大递归限度(999次)。在网上查找以后，发现了一种神奇的算法——贪心算法。通过不断找局部最优的方式找到全局最优解，不断缩小问题的规模。
 ## Python代码(48ms)
 ```
 class Solution(object):
