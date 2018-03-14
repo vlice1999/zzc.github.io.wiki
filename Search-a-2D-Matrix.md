@@ -73,6 +73,7 @@ public:
         col=matrix[0].size();
         if(col==0)return false;
         for(int i=0;i<row;i++){
+            //if(matrix[i][col-1]<target)continue;(加了这句话快了75ms)
             if(matrix[i][0]>target)return false;
             if(matrix[i][0]<=target&&target<=matrix[i][col-1]){
                 for(int j=0;j<col;j++){
@@ -101,6 +102,7 @@ class Solution(object):
         if col==0:
             return False
         for i in range(row):
+            #if matrix[i][col-1]<target:continue(快了40ms)
             if matrix[i][0]>target: return False
             if matrix[i][0]<=target and matrix[i][col-1]>=target:
                 for j in range(col):
@@ -110,3 +112,4 @@ class Solution(object):
                         return True
         return False
 ```
+第一个题的算法，运行时间短，第二个题的算法运行时间就很长了(*/ω＼*)
